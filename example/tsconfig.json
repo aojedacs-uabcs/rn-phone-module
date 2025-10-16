@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "rn-phone-module": ["../src/index"],
+      "rn-phone-module/*": ["../src/*"]
+    }
+  }
+}
